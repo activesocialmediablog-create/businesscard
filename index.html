@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+  <!-- Primary SEO Meta Tags -->
+  <title>A Basic Digital Business Card.</title>
+
+  <meta name="description" content="Elevate your networking with a digital business card.Get a free (or low-cost) basic digital business card that never runs out.">
+  
+  <!--Font Awesom CDN Link-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  
+  <!-- Author and Generator (Optional but good practice) -->
+  <meta name="Jan Tech" content="Create your basic digital business card in minutes with afforabele prices.Eco-friendly and always up-to-date.">
+  <meta name="generator" content="Netlify/GitHub">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+<style>
+   *,
+::after,
+::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+
+h2 { font-size: clamp(1.1rem, 3vw, 2.1rem); 
+margin-top: 0;}
+p { font-size: clamp(.9rem, 4vw, 1.4rem); 
+line-height: 1;}
+:root {
+  --background-color: #ffffff;
+  --default-color: #535d6b;
+  --heading-color: #344761;
+  --accent-color: #5c99ee;
+  --accent-color-title: #279ae4;
+  --surface-color: #ffffff;
+  --contrast-color: #ffffff;
+  --social-hover-color: #1e90ff;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  /*font-size: 1rem;*/
+  line-height: 1.5;
+  background: #fff;
+  overflow-x: hidden;
+  margin: 1.5rem;
+}
+
+/* Main container */
+.business-card {
+  width: 95%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+
+/* Section heading */
+.business-card h1 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  text-align: center;
+  font-weight: 700;
+  margin: 1rem 0 2rem;
+  padding-bottom: 2rem;
+  position: relative;
+}
+
+.section-title h1::before {
+  content: "";
+  position: absolute;
+  width: 200px;
+  height: 2px;
+  background: color-mix(in srgb, var(--default-color), transparent 60%);
+  left: 0;
+  right: 0;
+  bottom: 1px;
+  margin: auto;
+}
+
+.section-title h1::after {
+  content: "";
+  position: absolute;
+  width: 70px;
+  height: 4px;
+  background: var(--accent-color-title);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+}
+
+
+
+/* Business card */
+.card {
+  display: flex;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 0;
+  width: 100%;
+  max-width: 550px;
+  margin: 0 auto;
+
+  background: #ddebf8;
+  color: #2b2839;
+
+  border: 1px solid #e2e8f0;
+  border-radius: .8rem;
+  overflow: hidden;
+
+  box-shadow: 0 1px 5px rgba(15, 23, 42, .08);
+
+  transition: transform .3s ease,
+              box-shadow .3s ease;
+}
+
+/*.card {
+   width: 50%;
+     /* min-width: 32rem;*/
+      /*margin: 0 auto;
+      
+      display: flex;
+  gap: .7rem;
+  justify-content: space-around;
+      text-align: center;
+      background: #ddebf8;
+      color: #2b2839; 
+  border-radius: .8rem;
+  box-shadow: 0 1px 0 rgba(15, 23, 42, .06);
+ 
+  /* this adds the "card" effect */
+ /* border: 1px solid #e2e8f0;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding-bottom: 0;
+  transition: 0.5s all ease;
+  
+}*/
+
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  /*border: 1px solid #5c99ee;*/
+  border-bottom: 3px solid #5c99ee;
+  border-right: 2px solid #5c99ee;
+  /*border-bottom: 5px solid #d8cefe;
+      border-radius: 15px;*/
+      transition: 0.3s all ease;
+  
+  
+}
+/* Image container */
+.card-image {
+  flex: 0 0 35%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* Profile image */
+.card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform .5s ease;
+}
+
+/* Image hover */
+.card-image:hover img {
+  transform: scale(1.05);
+}
+
+
+ 
+
+  .flex-grow-1 {
+  flex-grow: 1 !important;
+}
+ 
+  
+
+
+/* Member information */
+.member-info {
+  flex: 1;
+  min-width: 0;
+  padding: 1.2rem 1.5rem;
+  text-align: left;
+}
+
+.member-info h2 {
+  font-size: clamp(1.2rem, 2vw, 1.8rem);
+  color: var(--heading-color);
+  margin-bottom: 5px;
+}
+
+
+.flex-grow-1 {
+  flex-grow: 1 !important;
+}
+
+.member-info span {
+  display: block;
+  font-size: .9rem;
+  color: var(--default-color);
+  margin-bottom: 15px;
+}
+
+.member-info p {
+  font-size: .9rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+
+
+
+/* Social Media Icons*/
+
+a {
+  margin-top: 0;
+  text-decoration: none;
+  font-size: 1rem;
+  color: #344761;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  font-size: 1rem;
+  transition: 0.3s all ease;
+  border-radius: 4px;
+  border: 1px solid color-mix(in srgb, #535d6b, transparent 90%);
+}
+.member-info .social {
+  display: flex;
+  flex-wrap:wrap;
+  gap: .7rem;
+}
+
+.member-info .social a:hover {
+   color: #1e90ff;
+  font-weight: 700; 
+  border-color: #5c99ee;
+  
+}
+
+/* Tablet and mobile */
+@media screen and (max-width: 700px) {
+
+  body {
+    padding: 1rem;
+  }
+
+  .business-card {
+    width: 100%;
+  }
+
+  .card {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .card-image {
+    flex: none;
+    width: 100%;
+  }
+
+  .card-image img {
+    width: 100%;
+    height: 280px;
+    min-height: 0;
+    object-fit: cover;
+  }
+
+  .member-info {
+    padding: 1.2rem;
+  }
+}
+
+/* Small mobile screens */
+@media screen and (max-width: 400px) {
+
+  .card-image img {
+    height: 230px;
+  }
+
+  .member-info {
+    padding: 1rem;
+  }
+}
+
+  </style>
+  
+  </head>
+<body>
+
+  <section class="business-card section-title">
+    <h1> A Digital Business Card.</h1>
+<article class="card">
+        <div class="card-image">
+          <img src="https://randomuser.me/api/portraits/men/61.jpg" alt="profile-img" class="avatar">
+
+
+        </div>
+
+
+        <div class="member-info flex-grow-1">
+             
+          <h2>Joh Doe</h2>
+          <span>Web Developer</span>
+          
+            <p> Expert proficiency in <strong>HTML5</strong>, <strong>CSS3</strong>, <strong>JavaScript</strong>, <strong>Bootstrap 6</strong>, and <strong>Tailwind CSS.</strong> Let's connect!</p>
+  
+          <div class="social">
+       <a href="https://github.com/" target="_blank"> <i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://x.com/" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.youtube.com/" target="_blank"><i class="fa-brands fa-square-youtube"></i></a>
+            </div>
+  </div>
+      </article>
+
+</section>
+  
+</body>
+</html>
+
